@@ -43,11 +43,20 @@ body {
   box-shadow: 0 0 0 3px rgba(196, 138, 88, 0.3);
 }
 
+.brand-mark-svg {
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 6px rgba(196, 138, 88, 0.45));
+}
+
 .brand-text {
   font-family: "Playfair Display", Georgia, "Times New Roman", serif;
   font-size: 0.9rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+}
+
+.brand-underline-svg {
+  margin-top: 0.1rem;
 }
 
 .nav-link {
